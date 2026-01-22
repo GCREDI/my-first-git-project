@@ -1,0 +1,17 @@
+Lo que aprendí:
+Aprendí a crear un repositorio Git desde cero, inicializarlo con git init,
+agregar archivos al área de preparación con git add y guardar versiones del
+proyecto usando git commit. También aprendí a revisar el estado del repositorio
+y el historial de commits.
+
+Desafíos enfrentados:
+Al principio Git no me permitía hacer commits porque no tenía configurado
+mi nombre y correo electrónico. También intenté agregar archivos que no
+existían, lo cual me ayudó a entender el orden correcto de trabajo en Git.
+
+Qué hace cada comando de Git:
+git init: inicializa un repositorio Git en una carpeta.
+git add: prepara archivos para ser incluidos en un commit.
+git commit: guarda una versión del proyecto.
+git status: muestra el estado actual del repositorio.
+git log: muestra el historial de commits.
